@@ -1,0 +1,27 @@
+{
+  "language": "hungarian",
+  "code": "hu",
+  "name": "Hungarian",
+  "nativeName": "Magyar",
+  "rtl": false,
+  "maintainers": [
+    "XoopsLanguages Team"
+  ],
+  "core": {
+    "2.3.1": {
+      "lifecycle": "eol",
+      "download": "https://github.com/XoopsLanguages/hungarian/releases/download/latest/hungarian-core-2.3.1.zip"
+    },
+    "2.7.0": {
+      "lifecycle": "active",
+      "coverage": 98.1,
+      "provided": 3040,
+      "required": 3098,
+      "updated": "2026-05-04",
+      "download": "https://github.com/XoopsLanguages/hungarian/releases/download/latest/hungarian-core-2.7.0.zip",
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/hungarian/master/manifest.json"
+    }
+  },
+  "modules": {},
+  "themes": {}
+}

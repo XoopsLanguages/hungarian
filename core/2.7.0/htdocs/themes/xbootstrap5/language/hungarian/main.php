@@ -1,0 +1,66 @@
+<?php
+
+define('THEME_INFO', 'Információ');
+define('THEME_CLOSE', 'Bezárás');
+
+//Nav Menu
+define('THEME_HOME', 'Főoldal');
+define('THEME_MODULE1', 'Rólunk');
+define('THEME_MODULE2', 'Hírek');
+define('THEME_MODULE3', 'Fórum');
+define('THEME_MODULE4', 'Kapcsolat');
+define('THEME_SEARCH_TEXT', 'Keresés itt...');
+define('THEME_SEARCH_BUTTON', 'Ugrás');
+
+//Slider
+define('THEME_READMORE', 'Tovább');
+
+define('THEME_SLIDE_LABEL1', 'Első diacímke');
+define('THEME_SLIDE_SUBLABEL1', 'Néhány reprezentatív helyőrző tartalom az első diához.');
+define('THEME_SLIDE_LABEL2', 'Második diacímke');
+define('THEME_SLIDE_SUBLABEL2', 'Néhány reprezentatív helyőrző tartalom a második diához.');
+define('THEME_SLIDE_LABEL3', 'Harmadik diacímke');
+define('THEME_SLIDE_SUBLABEL3', 'Néhány reprezentatív helyőrző tartalom a harmadik diához.');
+define('THEME_SLIDE_LABEL4', 'Negyedik diacímke');
+define('THEME_SLIDE_SUBLABEL4', 'Néhány reprezentatív helyőrző tartalom a negyedik diához.');
+define('THEME_SLIDE_LABEL5', 'Ötödik diacímke');
+define('THEME_SLIDE_SUBLABEL5', 'Néhány reprezentatív helyőrző tartalom az ötödik diához.');
+define('THEME_SLIDE_LABEL6', 'Hatodik diacímke');
+define('THEME_SLIDE_SUBLABEL6', 'Néhány reprezentatív helyőrző tartalom a hatodik diához.');
+//Home Message
+define('THEME_ABOUTUS', 'Rólunk');
+define('THEME_LEARNINGMORE', 'További információ...');
+
+//NewBB
+define('THEME_NEWBB_TOPIC', 'Továbbiak');
+define('THEME_FORUM_SPONSORBY', 'Szponzor: ');
+define('THEME_GOTOTHEFORUM', 'Ugrás a fórumhoz');
+define('THEME_FORUM_DESCRIPTION', 'Leírás');
+define('THEME_NEWBB_SEARCH_FORUM', 'Keresés a fórumban...');
+define('THEME_NEWBB_SEARCH_TOPIC', 'Keresés a témában...');
+define('THEME_FORUM_DESC', 'Erről a fórumról');
+define('THEME_FORUM_NEWTOPIC', 'Új téma');
+define('THEME_FORUM_REGISTER', 'Regisztráció');
+define('THEME_FORUM_SEARCH', 'Keresés');
+define('THEME_FORUM_ADVSEARCH', 'Speciális keresés');
+if (!defined ('THEME_FORUM_REPLY')) {
+    define('THEME_FORUM_REPLY', 'Válasz');
+}
+define('THEME_ADD_POLL', 'Szavazás hozzáadása');
+
+//Block login
+define('THEME_LOGIN', 'Felhasználónevedd');
+define('THEME_PASS', 'Jelszavad');
+
+//Block User
+define('THEME_USER_WELCOME', 'Üdvözlet');
+
+//Account tab
+define('THEME_ACCOUNT', 'Fiók');
+define('THEME_ACCOUNT_EDIT', 'Fiók szerkesztése');
+define('THEME_ACCOUNT_LOGIN', 'Bejelentkezés');
+define('THEME_ACCOUNT_LOGOUT', 'Kijelentkezés');
+define('THEME_ACCOUNT_MESSAGES', 'Üzenetek');
+define('THEME_ACCOUNT_NOTIFICATIONS', 'Értesítések');
+define('THEME_ACCOUNT_REGISTER', 'Regisztráció');
+define('THEME_ACCOUNT_TOOLBAR', 'Eszköztár');

@@ -1,0 +1,135 @@
+html NYILVÁNOS "-//W3C//DTD HTML 4.01 Transitional//EN"
+<html>
+<head>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<title>XOOPS telepítési útmutató</title>
+<meta content="XOOPS" name="keywords"/>
+<meta content="XOOPS installation guide" name="description"/>
+<style type="text/css">
+        body {
+            font-family:                        Lucida Grande, Verdana, Geneva, Sans-serif;
+            margin:                             0;
+            padding:                            0;
+            font-size:                          13px;
+            color:                              #333;
+            background-color:                   #fff;
+        }
+
+        a {
+            color:                              #3D9DD3;
+            background-color:                   transparent;
+            text-decoration:                    none;
+            font-weight:                        normal;
+        }
+
+        a:visited {
+            color:                              #3D9DD3;
+            background-color:                   transparent;
+            text-decoration:                    none;
+        }
+
+        a:hover {
+            color:                              #3D9DD3;
+            text-decoration:                    none;
+            background-color:                   transparent;
+        }
+
+        .page {
+            background-color:                   #fff;
+            margin:                             10px 30px 0;
+            padding:                            0;
+        }
+
+        .page h1 {
+            background-color:                   transparent;
+            border-bottom:                      1px solid #999;
+            color:                              #000;
+            font-size:                          18px;
+            font-weight:                        bold;
+            margin:                             28px 0 16px 0;
+            padding:                            5px 0 6px 0;
+        }
+
+        .page h2 {
+            background-color:                   transparent;
+            color:                              #000;
+            font-size:                          16px;
+            font-weight:                        bold;
+            margin:                             28px 0 16px 0;
+            padding:                            5px 0 6px 0;
+        }
+
+        .page h3 {
+            background-color:                   transparent;
+            color:                              #000;
+            font-size:                          14px;
+            font-weight:                        bold;
+        }
+
+        .page ul {
+            margin:                             20px 0 15px 0;
+        }
+
+        .page li {
+            margin-bottom:                      9px;
+        }
+
+        .page li p {
+            margin-left:                        0;
+            margin-right:                       0;
+        }
+
+        p {    }
+
+    </style>
+</head>
+<body>
+<div class="page">
+<h1>XOOPS telepítése</h1>
+<h2>Első telepítés</h2>
+<h3>Előszó:</h3>
+<p>
+<abbr title="eXtensible Object-Oriented Portal System">XOOPS</abbr> nyílt forráskódú
+        PHP nyelven írt objektum-orientált webes publikációs rendszer. Ideális eszköz a
+        kis és nagy dinamikus közösségi webhelyek, cégen belüli portálok, vállalati portálok, webblogok és még sok más fejlesztése.
+    </p>
+<p>
+        A XOOPS a következő feltételek szerint kerül kiadásra
+        <a href="https://www.gnu.org/licenses/gpl-2.0.html" rel="external">GNU General Public License (GPL)</a>
+        2-es vagy újabb verzió, és ingyenesen használható és módosítható.
+        A továbbterjesztés ingyenes, amennyiben betartja a GPL terjesztési feltételeit.
+    </p>
+<h2>Követelmények</h2>
+<ul>
+<li>WWW szerver (<a href="http://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external" s="">NGINX</a>, IIS stb.)</li>
+<li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 vagy újabb, 8.4+ ajánlott</li>
+<li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7 .8 vagy újabb, MySQL 8.4.5+ ajánlott</li>
+</ul>
+<h3>Telepítés előtt</h3>
+<ol>
+<li>Állítsa be megfelelően a WWW-kiszolgálót, a PHP-t és az adatbázis-kiszolgálót.</li>
+<li>Készítsen adatbázist XOOPS webhelyéhez.</li>
+<li>Felhasználói fiók elkészítése és hozzáférés biztosítása az adatbázishoz.</li>
+<li>Írhatóvá tegye a könyvtárakat és fájlokat: %s</li>
+<li>Biztonsági megfontolások miatt erősen javasoljuk, hogy távolítsa el az alábbi két könyvtárat <a href="http://phpsec.org/projects/guide/3.html" rel="external">dokumentumgyökér</a> és módosítsa a mappaneveket: %s</li>
+<li>Hozza létre (ha még nincs jelen) és tegye írhatóvá a könyvtárakat: %s</li>
+<li>Kapcsolja be a cookie-kat és a JavaScriptet böngészőjében.</li>
+</ol>
+<h2>Helyi telepítés</h2>
+<p>Ha helyi környezetet futtat fejlesztés vagy tesztelés céljából, győződjön meg arról, hogy az előzővel rendelkezik
+    követelmények teljesültek. Ha ez megtörtént, másolja ki a tartalmát <em>htdocs</em> directory (from the XOOPS
+    distribution file) to the root document path of your web environment. Once the files are copied there,
+    you can start the install by pointing you browser to "http://<em>yoursite.com</em>". Ez elindítja a telepítési folyamatot.
+</p>
+<h2>Telepítés hosztolt platformra</h2>
+<p>Ha hosztolt környezetben fut, csomagolja ki a XOOPS fájlokat helyben vagy a szerveren, ha van
+    shell (azaz SSH) hozzáférés. Ha végzett, ne felejtse el áthelyezni vagy másolni az összes XOOPS-fájlt a <em>htdocs</em>
+    könyvtárból a gyökér webcímtárba (a szolgáltató általában útmutatást ad erre a helyre).
+    A fájlok odamásolása után elindíthatja a telepítést úgy, hogy rámutat a böngészőre
+    "http://<em>yoursite.com</em>". Ez elindítja a telepítési folyamatot.
+</p>
+<h2>A telepítés folytatása</h2>
+<p>Csak kövesse a telepítő lépésenkénti utasításait.</p>
+</div>
+</body>
+</html>
