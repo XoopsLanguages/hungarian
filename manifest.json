@@ -20,6 +20,15 @@
       "updated": "2026-05-04",
       "download": "https://github.com/XoopsLanguages/hungarian/releases/download/latest/hungarian-core-2.7.0.zip",
       "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/hungarian/master/manifest.json"
+    },
+    "2.7.1": {
+      "lifecycle": "active",
+      "coverage": 98.1,
+      "provided": 3040,
+      "required": 3098,
+      "updated": "2026-07-25",
+      "download": "https://github.com/XoopsLanguages/hungarian/releases/download/latest/hungarian-core-2.7.1.zip",
+      "manifest_url": "https://raw.githubusercontent.com/XoopsLanguages/hungarian/master/manifest.json"
     }
   },
   "modules": {},
