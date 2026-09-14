@@ -1,0 +1,854 @@
+NYELVI KÜLÖNBSÉGEK
+=====================
+
+Az alábbiakban az egyes verziók és a következő verziók közötti nyelvi különbségek láthatók.
+
+
+================================
+2026/09: Version 2.7.4-Beta2
+================================
+/htdocs/modules/profile/language/english/admin.php
+- added define('_PROFILE_AM_DELETE_FAILED', 'Deleting %s failed; the account was not removed');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- added define('_MD_AM_TWOFACTORMODE', 'Two-factor authentication');
+- added define('_MD_AM_TWOFACTORMODEDSC', 'Off pauses every second-factor challenge while keeping each member\'s enrolment. Optional lets members enrol an authenticator app or e-mail codes, and challenges members who have enrolled.');
+- added define('_MD_AM_TWOFACTORMODE_OFF', 'Off (paused)');
+- added define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Optional');
+
+/htdocs/language/english/user2fa.php (new file)
+- added define('_US_2FA_HTTP_LOGIN', 'This popup cannot complete a two-factor login over HTTP because your password would be sent without encryption. Use the site login instead, or ask the administrator to enable HTTPS for the site.');
+- added define('_US_2FA_TITLE', 'Second step');
+- added define('_US_2FA_PROMPT', 'Enter the code from your authenticator app');
+- added define('_US_2FA_CODE', 'Authenticator code');
+- added define('_US_2FA_PROMPT_EMAIL', 'We sent a six-digit code to %s. Enter it below.');
+- added define('_US_2FA_CODE_EMAIL', 'Code from your e-mail');
+- added define('_US_2FA_SEND', 'Send a new code');
+- added define('_US_2FA_SENT', 'A new code was sent to %s. It is valid for ten minutes.');
+- added define('_US_2FA_SEND_WAIT', 'A code was sent less than a minute ago. Check your inbox and spam folder before requesting another one.');
+- added define('_US_2FA_SEND_FAILED', 'The code could not be sent right now. Try again in a moment, or use a recovery code.');
+- added define('_US_2FA_EMAIL_SUBJECT', '%s: your sign-in code');
+- added define('_US_2FA_EMAIL_BODY', 'Your sign-in code for %s is:\n\n%s\n\nIt is valid for %d minutes and works once. If you did not request it, ignore this message and consider changing your password.');
+- added define('_US_2FA_RECOVERY', 'Use a recovery code instead');
+- added define('_US_2FA_RECOVERY_HINT', 'Each recovery code works once. Using one sends you an e-mail.');
+- added define('_US_2FA_SUBMIT', 'Continue');
+- added define('_US_2FA_STARTAGAIN', 'This sign-in has expired or was interrupted. Please start again.');
+- added define('_US_2FA_BACKTOLOGIN', 'Back to the login form');
+- added define('_US_2FA_BADCODE', 'That code was not accepted.');
+- added define('_US_2FA_LOCKED', 'Too many attempts. The second step is locked for fifteen minutes; a recovery code still works.');
+- added define('_US_2FA_UNAVAILABLE', 'The second step is not available right now. A recovery code still works, or contact the site administrator.');
+- added define('_US_2FA_REQUIRED', 'This account has two-factor authentication enabled. Please sign in through the site\'s login page.');
+- added define('_US_2FA_LOCKED_MAIL_SUBJECT', '%s: second step locked');
+- added define('_US_2FA_LOCKED_MAIL_BODY', 'Five wrong second-step codes were entered for your account at %s from %s. The second step is locked for fifteen minutes. If this was not you, change your password.');
+- added define('_US_2FA_RECOVERY_MAIL_SUBJECT', '%s: a recovery code was used');
+- added define('_US_2FA_RECOVERY_MAIL_BODY', 'A recovery code was used to sign in to your account at %s from %s. That code no longer works. If this was not you, change your password and reset your recovery codes.');
+
+/htdocs/language/english/user2famanage.php (new file)
+- added define('_US_2FAM_TITLE', 'Two-factor authentication');
+- added define('_US_2FAM_PASSWORD', 'Your current password');
+- added define('_US_2FAM_ENABLE', 'Set up an authenticator');
+- added define('_US_2FAM_CONFIRM', 'Confirm authenticator');
+- added define('_US_2FAM_CHOOSE', 'Choose how you want to receive your second step: an authenticator app, or a code by e-mail.');
+- added define('_US_2FAM_ENABLE_EMAIL', 'Use e-mail codes');
+- added define('_US_2FAM_EMAIL_HELP', 'E-mail codes: a six-digit code is sent to %s each time you sign in. Less secure than an authenticator app, because anyone who can read your e-mail can pass this step.');
+- added define('_US_2FAM_EMAIL_STEP', 'We sent a six-digit code to %s. Enter it below to confirm. It is valid for ten minutes.');
+- added define('_US_2FAM_CONFIRM_EMAIL', 'Confirm e-mail codes');
+- added define('_US_2FAM_CODE_HELP_EMAIL', 'The six-digit code from the e-mail we just sent you.');
+- added define('_US_2FAM_ENABLED_EMAIL', 'E-mail codes are enrolled. To make a change, enter your current password and the code we e-mail you, or a recovery code. Use the button below to request a code.');
+- added define('_US_2FAM_SEND', 'Send me a code');
+- added define('_US_2FAM_MANUAL', 'Manual setup key');
+- added define('_US_2FAM_SCAN', 'QR code for your authenticator app');
+- added define('_US_2FAM_STEP_APP', 'You need an authenticator: any app or password manager that generates time-based one-time codes (TOTP) will work, on your phone or computer. If you do not have one yet, install one of your choice first (e.g. Google Authenticator, Microsoft Authenticator, Aegis or FreeOTP).');
+- added define('_US_2FAM_STEP_ADD', 'In the app, add an account: scan this QR code, or choose manual entry and type the setup key shown below it.');
+- added define('_US_2FAM_STEP_CODE', 'The app now shows a six-digit code that changes every 30 seconds. Type the code it shows right now into the field below and confirm.');
+- added define('_US_2FAM_CODE_HELP', 'The six-digit code your authenticator app shows right now.');
+- added define('_US_2FAM_HTTP', 'This connection uses plain HTTP. Your password, session, authenticator setup key and recovery codes can be intercepted. Use HTTPS whenever possible.');
+- added define('_US_2FAM_CODES', 'Save these recovery codes now');
+- added define('_US_2FAM_CODES_HELP', 'Each code works once. These codes will not be displayed again. Keep them somewhere safe, separate from this account.');
+- added define('_US_2FAM_DISABLE', 'Disable two-factor authentication');
+- added define('_US_2FAM_REGENERATE', 'Replace recovery codes');
+- added define('_US_2FAM_ENABLED', 'An authenticator is enrolled. Enter your current password and an authenticator or recovery code to make a change.');
+- added define('_US_2FAM_DISABLED', 'Two-factor authentication is disabled.');
+- added define('_US_2FAM_PAUSED', 'The site has paused two-factor challenges. Your factor is kept, and remember-me remains unavailable for enrolled accounts.');
+- added define('_US_2FAM_UNAVAILABLE', 'Two-factor setup or management is unavailable. Please contact the site administrator.');
+- added define('_US_2FAM_STARTAGAIN', 'Setup expired or the account changed. Enter your password to start setup again.');
+- added define('_US_2FAM_BADPASSWORD', 'Your current password was not accepted.');
+- added define('_US_2FAM_RESET', 'Reset this user’s two-factor authentication');
+- added define('_US_2FAM_STATUS_NONE', 'Not enrolled');
+- added define('_US_2FAM_STATUS_TOTP', 'Authenticator app enrolled');
+- added define('_US_2FAM_STATUS_EMAIL', 'E-mail codes enrolled');
+- added define('_US_2FAM_STATUS_UNAVAILABLE', 'Status unavailable');
+- added define('_US_2FAM_RESET_HELP', 'This disables the user’s second factor, whichever method they enrolled, and revokes their recovery codes and remember-me cookies. Existing signed-in sessions remain active. Enter your own administrator password to confirm.');
+- added define('_US_2FAM_RESET_DONE', 'The user’s two-factor authentication was reset.');
+- added define('_US_2FAM_BACK', 'Back to account');
+- added define('_US_2FAM_DONE', 'Two-factor authentication is enabled.');
+- added define('_US_2FAM_REPLACED', 'Previous recovery codes have been revoked.');
+- added define('_US_2FAM_NOTICE_SUBJECT', '%s: two-factor authentication changed');
+- added define('_US_2FAM_NOTICE_BODY', 'Two-factor authentication or recovery codes were changed for your account at %s from %s. If this was not you, contact the site administrator.');
+- added define('_US_2FAM_RESET_SUBJECT', '%s: an administrator reset your two-factor authentication');
+- added define('_US_2FAM_RESET_BODY', 'An administrator disabled your second factor and revoked its recovery codes at %s from %s. Existing signed-in sessions remain active. Sign in and set up two-factor authentication again. Contact the site administrator if this was unexpected.');
+
+/upgrade/language/english/twofactor.php (new file)
+- added define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_OK', 'Sodium is available for two-factor authentication.');
+- added define('_XOOPS_UPGRADE_TWOFACTOR_SODIUM_MISSING', 'Two-factor authentication requires the PHP sodium extension. Enable it for the web server and reload this page. Without it, setup and authenticator-code verification are unavailable; enrolled users need a recovery code or an administrator reset. Upgrading can continue with two-factor authentication off.');
+
+/htdocs/install/language/english/twofactor.php
+- added define('TWOFACTOR_SODIUM', 'Sodium extension: required for two-factor authentication');
+- added define('TWOFACTOR_SODIUM_MSG', 'Enable the PHP sodium extension for the web server and reload this page before enabling two-factor authentication. Without it, setup and authenticator-code verification are unavailable. Installation can continue with two-factor authentication off.');
+
+================================
+2026/09: Version 2.7.4-Beta1
+================================
+/htdocs/modules/system/language/english/menus/menus.php (new file — front-end labels of the default system menu)
+- moved from /htdocs/modules/system/language/english/admin/menus.php, values unchanged:
+  define('MENUS_HOME', 'Home');
+  define('MENUS_ADMIN', 'Administration');
+  define('MENUS_ACCOUNT', 'Account');
+  define('MENUS_ACCOUNT_EDIT', 'Edit Account');
+  define('MENUS_ACCOUNT_LOGIN', 'Login');
+  define('MENUS_ACCOUNT_LOGOUT', 'Logout');
+  define('MENUS_ACCOUNT_REGISTER', 'Sign Up');
+  define('MENUS_ACCOUNT_MESSAGES', 'Messages');
+  define('MENUS_ACCOUNT_NOTIFICATIONS', 'Notifications');
+  define('MENUS_ACCOUNT_TOOLBAR', 'Toolbar');
+  (resolved at render time from titles seeded by include/menu_seed.php; translations go in
+  language/<lang>/menus/menus.php, see menus.dist.php)
+
+/htdocs/modules/system/language/english/admin/users.php
+- added define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No such user');
+  (used by admin/users/main.php since 2.5 but never defined; PHP 8 raised an
+  undefined-constant error instead of redirecting)
+
+================================
+2026/08: Version 2.7.3-Final
+================================
+/htdocs/language/english/user.php
+- hozzáadva define('_US_SURETOLOGOUT', 'Are you sure you want to log out?');
+  (a kijelentkezés most megerősítést kér, ha a kérés nem tartalmaz munkamenet-tokent)
+
+================================
+2026/08: Version 2.7.3-RC1
+================================
+/htdocs/class/xoopseditor/sceditor/language/english.php (új fájl — SCEditor szerkesztő)
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR', 'SCEditor (BBCode)');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_STRIKE', 'Strikethrough');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_LEFT', 'Align left');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_CENTER', 'Align center');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_RIGHT', 'Align right');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_SIZE', 'Font Size');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_SIZE_PROMPT', 'Size (%s):');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_EMAIL', 'Email');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_EMAIL_PROMPT', 'Email address:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_SITEURL', 'Site URL');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_SITEURL_PROMPT', 'Site-relative path:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_QUOTE', 'Quote');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_CODE', 'Code');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_LIST', 'Bulleted list');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_IMAGE', 'Image');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_IMAGE_PROMPT', 'Image URL:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE', 'YouTube');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_YOUTUBE_PROMPT', 'YouTube URL or video ID:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Width:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Height:');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki link');
+- hozzáadva define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki page:');
+
+================================
+2026/07: Version 2.7.1-Final
+================================
+/htdocs/themes/xbootstrap5/language/english/main.php
+- hozzáadva define('THEME_COMMENT_OPTIONS', 'Comment View Options');
+  (már megtalálható a themes/xswatch5-ben; itt az egységesség kedvéért lett hozzáadva)
+
+A privát üzenetek konstansai átnevezésre kerültek a szabványos _MD_ / _AM_ / _MI_
+előtagokra. Az angol értékek nem változtak, így a fordítóknak csak a konstansokat kell
+úmrenevezniük a saját fájljaikban - újrafordítás nem szükséges.
+
+/htdocs/language/english/pmsg.php
+- átnevezve _PM_* -> _MD_PM_* (35 konstans, pl. _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/main.php
+- átnevezve _PM_* -> _MD_PM_* (69 konstans, pl. _PM_DELETED -> _MD_PM_DELETED)
+
+/htdocs/modules/pm/language/english/admin.php
+- átnevezve _PM_AM_* -> _AM_PM_* (8 konstans, pl. _PM_AM_PRUNE -> _AM_PM_PRUNE)
+
+/htdocs/modules/pm/language/english/modinfo.php
+- átnevezve _PM_MI_* -> _MI_PM_* (18 konstans, pl. _PM_MI_NAME -> _MI_PM_NAME)
+
+================================
+2026/05/17: Version 2.7.1-Betas/RC1
+================================
+/htdocs/modules/system/language/english/admin/blocksadmin.php
+- hozzáadva define('_AM_SYSTEM_BLOCKS_INVALID_CLONE', 'Invalid block parameters.');
+
+================================
+2025/03/30: 2.7.0-Béta verzió (korábban 2.5.12-Betas néven jelent meg)
+================================
+/htdocs/install/language/english/install.php
+- hozzáadva define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
+- hozzáadva define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+/htdocs/modules/system/language/english/admin/modulesadmin.php
+- hozzáadva define('_AM_SYSTEM_MODULES_CONFIG_DATA_INVALID', ' ERROR: Skipped malformed config entry %s. ');
+
+/htdocs/modules/system/language/english/admin.php
+- hozzáadva define('_AM_SYSTEM_MENUS', 'Menük');
+- added define('_AM_SYSTEM_MENUS_DESC', 'Webhely-navigációs menük kezelése');
+
+/htdocs/modules/system/language/english/modinfo.php
+- added define('_MI_SYSTEM_MENUS_ACTIVE', 'Menürendszer engedélyezése');
+- added define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'A beépített menükezelő rendszer engedélyezése a webhelyen való navigációhoz');
+
+/htdocs/modules/system/language/english/admin/menus.php (ÚJ FÁJL)
+A
+- hozzáadva define('_AM_SYSTEM_MENUS_NAV_MAIN', 'Menükezelő');
+- added define('_AM_SYSTEM_MENUS_NAV_BACK', 'Vissza a menülistához');
+- ​​added define('_AM_SYSTEM_MENUS_NAV_CATEGORY', 'Kategória nézet');
+- added define('_AM_SYSTEM_MENUS_NAV_TIPS', '<strong>Tippek:</strong><ul>...');
+- hozzáadva define('_AM_SYSTEM_MENUS_ACTIVE', 'Aktív');
+- added define('_AM_SYSTEM_MENUS_ACTIVE_YES', 'Engedélyezve');
+- added define('_AM_SYSTEM_MENUS_ACTIVE_NO', 'Letiltva');
+- added define('_AM_SYSTEM_MENUS_SAVED', 'Sikeresen elmentve');
+- added define('_AM_SYSTEM_MENUS_DELETED', 'Sikeresen törölve');
+- added define('_AM_SYSTEM_MENUS_ORDER_SAVED', 'Rendelés mentve');
+- hozzáadva define('_AM_SYSTEM_MENUS_LISTCAT', 'Lista kategóriák');
+- added define('_AM_SYSTEM_MENUS_LISTITEM', 'Listaelemek');
+- ​​added define('_AM_SYSTEM_MENUS_ADDCAT', 'Kategória hozzáadása');
+- hozzáadva define('_AM_SYSTEM_MENUS_EDITCAT', 'Kategória szerkesztése');
+- added define('_AM_SYSTEM_MENUS_DELCAT', 'Kategória törlése');
+- added define('_AM_SYSTEM_MENUS_CATTITLE', 'Kategória címe');
+- added define('_AM_SYSTEM_MENUS_CATTITLE_DESC', 'Egy nyelvi állandó név (pl. MENUS_HOME) használható itt, így a címke lefordítható.');
+- added define('_AM_SYSTEM_MENUS_CATPREFIX', 'Előtag (HTML)');
+- added define('_AM_SYSTEM_MENUS_CATPREFIX_DESC', 'Opcionális jelölés a kategória címe előtt, például egy Font Awesome ikon.');
+- hozzáadva define('_AM_SYSTEM_MENUS_CATSUFFIX', 'Utótag (HTML)');
+- added define('_AM_SYSTEM_MENUS_CATSUFFIX_DESC', 'Opcionális jelölés a kategória címe után.');
+- hozzáadva define('_AM_SYSTEM_MENUS_CATURL', 'URL');
+- added define('_AM_SYSTEM_MENUS_CATURL_DESC', 'Maga kategória linkje, például "index.php" vagy abszolút URL.');
+- ​​added define('_AM_SYSTEM_MENUS_CATTARGET', 'Link Target');
+- hozzáadva define('_AM_SYSTEM_MENUS_CATPOSITION', 'Pozíció');
+- added define('_AM_SYSTEM_MENUS_DELCAT_CONFIRM', 'Biztosan törölni szeretné a "%s" kategóriát és az összes elemét?');
+- added define('_AM_SYSTEM_MENUS_ADDITEM', 'Elem hozzáadása');
+- added define('_AM_SYSTEM_MENUS_EDITITEM', 'Elem szerkesztése');
+- added define('_AM_SYSTEM_MENUS_DELITEM', 'Elem törlése');
+- ​​added define('_AM_SYSTEM_MENUS_ITEMTITLE', 'Elem címe');
+- added define('_AM_SYSTEM_MENUS_ITEMTITLE_DESC', 'Itt egy nyelvi állandó név használható, így a címke lefordítható.');
+- added define('_AM_SYSTEM_MENUS_ITEMPREFIX', 'Előtag (HTML)');
+- ​​added define('_AM_SYSTEM_MENUS_ITEMPREFIX_DESC', 'Opcionális jelölés az elem címe előtt, például egy Font Awesome ikon.');
+- added define('_AM_SYSTEM_MENUS_ITEMSUFFIX', 'Utótag (HTML)');
+- added define('_AM_SYSTEM_MENUS_ITEMSUFFIX_DESC', 'Opcionális jelölés az elem címe után. Támogatja a <{xoInboxCount}> helyőrzőt.');
+- added define('_AM_SYSTEM_MENUS_ITEMURL', 'URL');
+- added define('_AM_SYSTEM_MENUS_ITEMTARGET', 'Link Target');
+- added define('_AM_SYSTEM_MENUS_ITEMPOSITION', 'Pozíció');
+- added define('_AM_SYSTEM_MENUS_ITEMPARENT', 'Szülőelem');
+- hozzáadva define('_AM_SYSTEM_MENUS_ITEMCATEGORY', 'Kategória');
+- ​​added define('_AM_SYSTEM_MENUS_DELITEM_CONFIRM', 'Biztosan törölni szeretné a "%s" elemet és annak alelemeit?');
+- added define('_AM_SYSTEM_MENUS_TARGET_SELF', 'Ugyanaz az ablak');
+- added define('_AM_SYSTEM_MENUS_TARGET_BLANK', 'Új ablak');
+- added define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY', 'Csoportok, amelyek láthatják ezt a kategóriát');
+- added define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_CATEGORY_DESC', 'A felhasználóknak kategória-hozzáféréssel kell rendelkezniük, mielőtt bármely elem láthatóvá válna.');
+- added define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM', 'Csoportok, amelyek láthatják ezt az elemet');
+- added define('_AM_SYSTEM_MENUS_PERMISSION_VIEW_ITEM_DESC', 'Az elemengedélyek ellenőrzése a szülőkategória engedélye után történik.');
+- added define('_AM_SYSTEM_MENUS_ERROR_CATNOTFOUND', 'A kategória nem található');
+- added define('_AM_SYSTEM_MENUS_ERROR_CATPROTECTED', 'Védett kategória nem törölhető');
+- added define('_AM_SYSTEM_MENUS_ERROR_CATINACTIVE', 'Nem aktiválható: a kategória inaktív');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMNOTFOUND', 'Az elem nem található');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMPROTECTED', 'Védett elem nem törölhető');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMPARENT', 'Érvénytelen szülőelem van kiválasztva');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMCYCLE', 'Nem lehet szülőt beállítani: körkörös hivatkozást hozna létre');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMDEPTH', 'A maximális beágyazási mélység (3 szint) túllépve');
+- added define('_AM_SYSTEM_MENUS_ERROR_PARENTINACTIVE', 'Nem lehet aktiválni: a szülőelem inaktív');
+- added define('_AM_SYSTEM_MENUS_ERROR_NOITEMS', 'Ebben a kategóriában nincsenek almenüelemek.');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMEDIT', 'Engedélyezze ezt az elemet szerkesztés előtt');
+- added define('_AM_SYSTEM_MENUS_ERROR_ITEMDISABLE', 'Engedélyezze ezt az elemet a törlés előtt');
+- added define('MENUS_HOME', 'Home');
+- hozzáadva define('MENUS_ADMIN', 'Adminisztráció');
+- hozzáadva define('MENUS_ACCOUNT', 'Fiók');
+- added define('MENUS_ACCOUNT_EDIT', 'Fiók szerkesztése');
+- hozzáadva define('MENUS_ACCOUNT_LOGIN', 'Bejelentkezés');
+- ​​added define('MENUS_ACCOUNT_LOGOUT', 'Kijelentkezés');
+- added define('MENUS_ACCOUNT_REGISTER', 'Regisztrálás');
+- added define('MENUS_ACCOUNT_MESSAGES', 'Üzenetek');
+- added define('MENUS_ACCOUNT_NOTIFICATIONS', 'Értesítések');
+- hozzáadva define('MENUS_ACCOUNT_TOOLBAR', 'Eszköztár');
+
+/htdocs/modules/system/constants.php
+- hozzáadva define('XOOPS_SYSTEM_MENUS', 19);
+
+/htdocs/modules/system/language/english/blocks.php
+-added define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "A 'várakozó tartalom' blokkolása a XOOPS 2.5.11 óta elavult, kérjük, használja a Várakozás modult");
+
+/htdocs/install/language/english/welcome.php
+- frissített PHP és MySQL verziók
+
+/htdocs/modules/pm/language/english/main.php
+- updated define('_MD_PM_EMAIL_DESC', 'Kedves %s! Ez egy üzenet a következő címen található fiókjából érkezett: ' . $GLOBALS['xoopsConfig']['sitename']);
+- updated define('_MD_PM_EMAIL_DESC', 'Kedves %s! Ez egy üzenet az Ön fiókjából érkezett a " . $GLOBALS['xoopsConfig']['sitename']);
+
+/htdocs/language/english/user.php
+- updated define('_US_SORRYNOTFOUND', 'Sajnáljuk, nem található megfelelő felhasználói információ.');
+- updated define('_US_SORRYNOTFOUND', 'Ha egy fiók megfelel a megadott adatoknak, akkor feldolgozzuk kérését. Ha rövid időn belül nem kap e-mailt, kérjük, ellenőrizze a spam mappáját, vagy lépjen kapcsolatba a webhely rendszergazdájával.');
+
+- frissítve define('_US_PWDMAILED', 'Jelszó a következőhöz: %s elküldve.');
+- updated define('_US_PWDMAILED', 'Ha ehhez az e-mailhez létezik fiók, akkor a jelszó visszaállítására vonatkozó utasításokat fog kapni. Ha szükséges, ellenőrizze a spam mappát, vagy lépjen kapcsolatba a webhely rendszergazdájával.');
+
+- frissítve define('_US_CONFMAIL', 'Megerősítő e-mail a következőhöz: %s elküldve.');
+- updated define('_US_CONFMAIL', 'Ha ehhez az e-mailhez létezik fiók, akkor a jelszó visszaállítására vonatkozó utasításokat fogjuk kapni. Szükség esetén ellenőrizze a spam mappát, vagy forduljon a webhely rendszergazdájához.');
+
+/htdocs/class/xoopseditor/tinymce5/language/english.php
+- átnevezte _XOOPS_EDITOR_TINYMCE_LANGUAGE5 nyelvről _XOOPS_EDITOR_TINYMCE5_LANGUAGE nyelvre
+
+/htdocs/modules/system/themes/transition/language/english/admin.php
+- átnevezte a _OXYGEN_Server_API-t _OXYGEN_SERVER_API-ra
+
+/htdocs/modules/system/language/english/admin/preferences.php.
+- added define('_MD_AM_SENDMAIL_NOT_FOUND', 'A Sendmail bináris fájl nem található. Kérjük, ellenőrizze a szerver konfigurációját.');
+- added define('_MD_AM_SENDMAIL_HELP_MISSING_BIN', 'Nem észleltünk érvényes sendmail-kompatibilis bináris fájlt. Telepítsen egy MTA-t (pl. Postfix, msmtp) vagy váltson SMTP-re a Beállításokban.');
+
+/htdocs/modules/system/language/english/admin/users.php
+- added define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'Ismeretlen csoport');
+
+/htdocs/modules/system/language/english/comment.php
+- added define('_CM_ADDCOMMENT', 'Megjegyzés hozzáadása');
+
+
+/htdocs/install/language/english/install.php
+- hozzáadva define('_WEBSITE_NAME', 'XOOPS webhely');
+- added define('_WEBSITE_SLOGAN', 'Csak használd!');
+- hozzáadva define('_WEBSITE_META_KEYWORDS', 'xoops, webalkalmazás keretrendszer, cms, tartalomkezelő rendszer');
+- added define('_WEBSITE_FOOTER', "Támogatja: XOOPS © 2001-{X_YEAR} <a href='https://xoops.org' rel='external' title='The XOOPS Project'>The XOOPS Project</a>");
+- added define('_WEBSITE_COPYRIGHT', 'Copyright © 2001-{X_YEAR}');
+- added define('_WEBSITE_DESCRIPTION', 'A XOOPS egy dinamikus objektum-orientált nyílt forráskódú portál szkript, PHP-ben írva.');
+- hozzáadva define('_WEBSITE_CENSOR_REPLACE', 'HOPP');
+
+
+================================
+2023/10/01: 2.5.11-es verzió – végleges
+================================
+/language/english/uploader.php
+-added define('_ER_UP_MODE_NOT_CHANGED', 'A fájl feltöltve, de a módot nem sikerült megváltoztatni');
+
+================================
+2023/10/01: 2.5.11-RC3 verzió
+================================
+
+MÓDOSÍTOTT FÁJLOK:
+upgrade/language/english/upgrade.php
+upgrade/language/english/smarty3.php
+
+htdocs/class/xoopseditor/tinymce/language/english.php
+- added define('_FAILGETIMG', 'Nem sikerült a %s kép lekérése');
+
+/htdocs/modules/system/language/english/modinfo.php
+- added define('_MI_DEFAULT_NOTIFICATION_METHOD_DISABLE', 'Átmenetileg letiltva');
+- added define('_MI_DEFAULT_NOTIFICATION_METHOD_EMAIL', 'E-mail');
+- ​​added define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Privát üzenet');
+
+/htdocs/modules/system/language/english/admin/preferences.php
+- added define('_MD_AM_DEFAULT_NOTIFICATION_METHOD', 'Alapértelmezett értesítési mód');
+- added define('_MD_AM_DEFAULT_NOTIFICATION_METHOD_DESC', 'Új felhasználóknak, amikor feliratkoznak az értesítésekre, pl. egy fórumról.');
+- hozzáadva define('_MD_AM_MODULEPREF',
+
+
+================================
+2023/03/19: 2.5.11-RC1 verzió
+================================
+
+MÓDOSÍTOTT FÁJLOK:
+htdocs/language/english/global.php
+- added define('_DB_QUERY_ERROR', 'A lekérdezés sikertelen! SQL: %s - Hiba: ');
+- hozzáadva define('_PRINT', 'Nyomtatás');
+- hozzáadva define('_PDF', 'PDF');
+- ​​hozzáadva define('_OFF', 'Ki');
+
+================================
+2021/09/02: Verzió 2.5.11-Betas
+================================
+
+MÓDOSÍTOTT FÁJLOK:
+htdocs/language/english/admin.php
+- added define('_AD_WARNING_NO_XML', 'A PHP XML kiterjesztés szükséges ehhez a függvényhez.');
+
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+A
+- added define('_AM_ADMINSTATS_LAST_MONTH', 'Múlt hónap');
+- added define('_AM_ADMINSTATS_LAST_WEEK', 'Múlt hét');
+- added define('_AM_ADMINSTATS_LAST_DAY', 'Utolsó nap');
+- ​​hozzáadva define('_AM_ADMINSTATS_LAST_HOUR', 'Utolsó óra');
+
+htdocs/language/english/global.php
+- hozzáadva define('_PRINT', 'Nyomtatás');
+- hozzáadva define('_PDF', 'PDF');
+- ​​hozzáadva define('_OFF', 'Ki');
+- megváltozott define('_ON', 'Be'); // 'on'-tól
+
+htdocs/language/english/global.php
+- ​​megváltozott define('_SIZE', 'Méret'); // betűméret
+- megváltozott define('_FONT', 'Betűtípus'); // betűtípuscsalád
+- megváltozott define('_COLOR', 'Szín'); // betűszín
+
+htdocs/install/language/english/install.php
+- added define('ERR_COPY_CONFIG_FILE', 'Nem sikerült másolni a %s konfigurációs fájlt');
+
+htdocs/install/language/english/welcome.php
+- az ajánlott PHP és MySQL verziók megváltoztak, a linkek "https:"-re változtak
+
+htdocs/modules/system/language/english/admin/preferences.php
+- megváltozott define('_MD_AM_SMTPHOSTDESC', 'Egyetlen gazdagépnév vagy több pontosvesszővel elválasztott gazdagépnév.<br>Minden gazdagéphez más portot is megadhat a következő formátum használatával: [hostname:port] (pl. "smtp1.example.com"p:25.smt.smt. is megadhatja). titkosítási típus, például: (pl. "tls://smtp1.example.com:587;ssl://smtp2.example.com:465").<br>A gazdagépeket sorrendben próbáljuk meg.');
+
+htdocs/modules/system/language/english/help/blocksadmin.html
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- megváltozott define('_AM_SYSTEM_MODULES_ADMIN', 'XOOPS modul adminisztráció');
+
+ÚJ FÁJLOK:
+htdocs/themes/xswatch4/language/english/main.php
+Az xswatch/language/english/main.php másolataként indult, majd:
+- hozzáadva define('THEME_TOOLBAR_DEBUGMODE', 'Hibakeresési mód');
+- hozzáadva define('THEME_TOOLBAR_THIS_MODULE', 'Ez a modul');
+- hozzáadva define('THEME_PERMISSIONS_LEGEND', 'Engedélyek és jelmagyarázat');
+- added define('THEME_INBOX_ALERT', 'PM Alert');
+- added define('THEME_INBOX_LINK', 'Kattintson ide a beérkező levelek megtekintéséhez!');
+- added define('THEME_EVENT_DOWNLOADS', 'Eseményletöltések');
+- ​​hozzáadva define('THEME_FILE_NAME', 'Fájl');
+- hozzáadva define('THEME_FILE_SIZE', 'Méret');
+- added define('THEME_CONTROL_NEXT', 'Next');
+- added define('THEME_CONTROL_PREVIOUS', 'Előző');
+
+htdocs/language/english/user.php
+- added define('_US_DESCRIPTIONMIN', 'Minimális szükséges hossz: %s');
+- added define('_US_DESCRIPTIONMAX', 'Maximális hossz: %s');
+
+htdocs/modules/system/language/english/admin/mailusers.php
+A
+- added define('_AM_SYSTEM_MAILUSERS_MAILTAGS5', '{X_NAME} kiírja a nevet vagy az uname-ot, ha üres');
+
+htdocs/modules/system/language/english/admin/images.php
+- added define("_AM_SYSTEM_IMAGES_SCATDELNG","Ez a kategória nem törölhető");
+
+htdocs/modules/system/language/english/admin/modulesadmin.php
+- ​​added define('_AM_SYSTEM_MODULES_INSTALL_THISMODULE', 'Ez a modul adminisztrátor');
+
+TÖRÖLT FÁJLOK:
+htdocs/modules/system/language/english/admin/users.php
+- deleted define('_AM_SYSTEM_USERS_MODIFYUSER', 'Felhasználó módosítása');
+- deleted define('_AM_SYSTEM_USERS_DELUSER', 'Felhasználó törlése');
+- deleted define('_AM_SYSTEM_USERS_GO', 'Menj!');
+
+================================
+2019.04.29.: 2.5.10 verzió végleges
+================================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK:
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+A
+- added define('_AM_LABEL_BAN_BY_IP', 'Az IP-k kitiltása az ellenőrzött rekordokon:');
+- hozzáadva define('_AM_BUTTON_BAN_BY_IP', 'IP tiltás!');
+- added define('_AM_JS_BANCONFIRM', 'IP tiltások rendben?');
+- added define('_AM_MSG_BANNEDIP', 'Az IP-k tiltva vannak');
+- added define('_AM_ADMINSTATS_TITLE', 'Védőnapló-összefoglaló');
+
+htdocs/xoops_lib/modules/protector/language/english/modinfo.php
+- hozzáadva define($constpref . '_ADMINSTATS', 'Áttekintés');
+- ​​added define($constpref . '_BANIP_TIME0DSC', 'Felfüggesztési idő másodpercben automatikus IP-tiltás esetén');
+
+htdocs/language/english/uploader.php
+- added define('_ER_UP_INDEXNOTSET', 'Kísérlet több fájl lekérésére, indexet kell beállítani.');
+
+htdocs/language/english/admin.php
+- added define('_AD_WARNING_OLD_PHP', 'FIGYELMEZTETÉS: Fontolja meg a PHP újabb verziójára való frissítést. A %s vagy újabb verzió ajánlott, és a jövőbeni XOOPS-verziókban is szükség lesz rá.');
+
+MÓDOSÍTOTT MEGHATÁROZÁSOK
+htdocs/xoops_lib/modules/protector/language/english/admin.php
+A
+- define('_AM_TXT_HOWTOCHANGEDB',"Ha meg szeretné változtatni az előtagot,<br> szerkessze manuálisan a %s/data/secure.php fájlt.<br><br>define('XOOPS_DB_PREFIX', '<b>%s</b>');");
+
+htdocs/install/english/welcome.php
+- megváltozott az ajánlott PHP verzió, hozzáadva a Speciális megjegyzések szakaszt a SELinuxhoz
+
+/home/richard/sites/x258i/htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- a '_AM_MODULEADMIN_ADMIN_FOOTER' definíciójában a XOOPS hivatkozások a következőre módosultak: 'https://xoops.org'
+
+ÚJ FÁJLOK:
+n/a
+
+===============================
+2017/08/01: Verzió 2.5.9 végleges
+===============================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+htdocs/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- hozzáadva define('_AM_MODULEADMIN_ABOUT_AMOUNT', 'Összeg');
+- added define('_AM_MODULEADMIN_ABOUT_AMOUNT_TTL', 'Kérjük, adjon meg USD összeget, pl. 25,00 USD');
+- hozzáadva define('_AM_MODULEADMIN_ABOUT_AMOUNT_CURRENCY', 'USD');
+- added define('_AM_MODULEADMIN_ABOUT_AMOUNT_SUGGESTED', '25.00');
+- added define('_AM_MODULEADMIN_ABOUT_AMOUNT_PATTERN', '\\$?[0-9]+(,[0-9]{3})*(\\.[0-9]{0,2})?$');
+- added define('_AM_MODULEADMIN_ABOUT_DONATE_IMG_ALT', 'Adományozzon PayPal vagy egy nagyobb hitelkártya segítségével online!');
+
+htdocs/install/language/english/install.php
+*MEGJEGYZÉS* A telepítő jelentősen megváltozott, ezért ezt a fájlt alaposan át kell tekinteni
+- added define("CURL_HTTP", "Client URL Library (cURL)");
+- hozzáadva define('XOOPS_COOKIE_DOMAIN_LABEL', 'Cookie-domain a webhelyhez');
+- added define('XOOPS_COOKIE_DOMAIN_HELP', 'Domain a cookie-k beállításához. Lehet üres, a teljes gazdagép az URL-ből (www.example.com), vagy a regisztrált domain aldomainek nélkül (example.com) az aldomainek közötti megosztáshoz (www.example.com és blog.com)';
+- hozzáadva define('INTL_SUPPORT', 'Nemzetköziesítési függvények');
+- hozzáadva define('XOOPS_SOURCE_CODE', "XOOPS a GitHubon");
+- added define('XOOPS_INSTALLING', 'Telepítés');
+- added define('XOOPS_ERROR_ENCOUNTERED', 'Hiba');
+- added define('XOOPS_ERROR_SEE_BELOW', 'Az üzeneteket lásd lent.');
+- ​​added define('MODULES_AVAILABLE', 'Elérhető modulok');
+- added define('INSTALL_THIS_MODULE', 'Add %s');
+
+htdocs/install/language/english/finish.php
+- módosítsa, hogy az új felhasználókat a xoops.org webhelyre irányítsa a modulokról és témákról szóló információkért
+
+htdocs/language/english/global.php
+- hozzáadva define('_UPLOAD', 'Feltöltés');
+- hozzáadva define('_SELECTFILES', 'Fájlok kiválasztása');
+- added define('_DROPFILESHERE', 'Húzza ide a fájlokat');
+- hozzáadva define('_RETRY', 'Újra');
+- hozzáadva define('_OK', 'Ok');
+- added define('_FORMATPROGRESS', '{percent}% of {total_size}');
+- ​​added define('_FAILUPLOAD', 'A feltöltés nem sikerült!');
+- added define('_WAITINGFORRESPONSE', 'Feldolgozás alatt...');
+- added define('_PAUSED', 'Paused');
+- added define('_PROCESSINGDROPPEDFILES', 'Eldobott fájlok feldolgozása...');
+- added define('_TYPEERROR', '{file} érvénytelen kiterjesztéssel rendelkezik. Érvényes bővítmény(ek): {extensions}!');
+- added define('_SIZEERROR', '{file} túl nagy, maximális fájlméret {sizeLimit}!');
+- added define('_MINSIZEERROR', '{file} túl kicsi, minimális fájlméret {minSizeLimit}!');
+- added define('_EMPTYERROR', '{file} üres, kérjük válassza ki újra a fájlokat anélkül!');
+- ​​added define('_NOFILESERROR', 'Nincs feltölthető fájl!');
+- added define('_TOOMANYITEMSERROR', 'Túl sok elem ({netItems}) lenne feltöltve. Az elemkorlát: {itemLimit}!');
+- added define('_MAXHEIGHTIMAGEERROR', 'A kép túl magas!');
+- added define('_MAXWIDTHIMAGEERROR', 'A kép túl széles!');
+- added define('_MINHEIGHTIMAGEERROR', 'A kép nem elég magas!');
+- added define('_MINWIDTHIMAGEERROR', 'A kép nem elég széles!');
+- added define('_RETRYFAILTOOMANYITEMS', 'Az újrapróbálkozás sikertelen – elérte a fájlkorlátot!');
+- ​​added define('_ONLEAVE', 'A fájlok feltöltése folyamatban van, ha most kilép, a feltöltés megszakad!');
+- added define('_UNSUPPORTEDBROWSERIOS8SAFARI', 'Javíthatatlan hiba – ez a böngésző nem engedélyez semmilyen fájlfeltöltést az iOS8 Safari súlyos hibái miatt. Kérjük, használja az iOS8 Chrome-ot, amíg az Apple ki nem javítja ezeket a problémákat!');
+
+htdocs/language/english/uploader.php
+- added define('_ER_UP_INISIZE', 'A feltöltött fájl meghaladja az upload_max_filesize direktívát a php.ini-ben');
+- added define('_ER_UP_FORMSIZE', 'A feltöltött fájl meghaladja a HTML űrlapon megadott MAX_FILE_SIZE direktívát');
+- added define('_ER_UP_PARTIAL', 'A feltöltött fájl csak részben lett feltöltve');
+- added define('_ER_UP_NOFILE', 'Nem lett feltöltve fájl');
+- added define('_ER_UP_NOTMPDIR', 'Hiányzik egy ideiglenes mappa');
+- added define('_ER_UP_CANTWRITE', 'Nem sikerült a fájlt lemezre írni');
+- added define('_ER_UP_EXTENSION', 'A fájlfeltöltés kiterjesztés miatt leállt. phpinfo() megtekintése');
+- added define('_ER_UP_UNKNOWN', 'Ismeretlen feltöltési hiba');
+
+htdocs/language/english/user.php
+- ​​deleted define('_US_USECOOKIE', 'Felhasználónevem tárolása cookie-ban 1 évig');
+
+htdocs/modules/profile/language/english/admin.php
+- added define('_PROFILE_AM_CANNOTDEACTIVATEWEBMASTERS', 'A Webmester fiókot nem lehet deaktiválni');
+
+htdocs/modules/system/language/english/admin/comments.php
+- added define('_MP_DELETECOUNT', 'A csoport tagjainak száma túl nagy (> 4000) ');
+
+htdocs/modules/system/language/english/admin/userrank.php
+- hozzáadva define('_AM_SYSTEM_USERRANK_ERROR', 'Hibák');
+
+upgrade/language/english/upgrade.php
+- hozzáadva define('_LANGUAGE', 'Nyelv');
+- hozzáadva define('_SUPPORT', 'Támogatás');
+- hozzáadva define('_XOOPS_SOURCE_CODE', 'XOOPS a GitHubon');
+- hozzáadva define('_PATCH_COUNT', 'Patch Sets');
+- added define('_USERNAME_PLACEHOLDER', 'Az Ön felhasználóneve');
+- hozzáadva define('_PASSWORD_PLACEHOLDER', 'Az Ön jelszava');
+- hozzáadva define('_CONTINUE', 'Continue');
+- added define('XOOPS_ERROR_ENCOUNTERED', 'Hiba');
+- added define('XOOPS_ERROR_SEE_BELOW', 'Az üzeneteket lásd lent.');
+
+htdocs/themes/xbootstrap/language/english/main.php
+- added define("THEME_USER_WELCOME", "Welcome");
+
+ÚJ FÁJLOK:
+- htdocs/modules/system/themes/transition/language/english/admin.php
+- htdocs/modules/system/themes/transition/language/english/localsupport.php
+
+- frissítés/nyelv/angol/
+*MEGJEGYZÉS* A frissítési kód jelentősen megváltozott, ezért ezeket a fájlokat alaposan át kell tekinteni
+- az összes javításonkénti nyelvi fájl áthelyezve a javítási könyvtárakból a frissítés/nyelv/*
+  azaz az upgrade/upd-2.0.18-to-2.3.0/language/english.php lett
+  upgrade/language/english/upd-2.0.18-to-2.3.0.php
+
+- upgrade/language/english/support.php (ugyanaz, mint a htdocs/install/language/english/support.php)
+- upgrade/language/english/welcome.php
+
+===============================
+2016.05.27.: 2.5.8-as verzió
+===============================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+/install/language/english/install.php
+/modules/system/language/english/admin/modulesadmin.php
+- added define('_AM_SYSTEM_MODULES_INSTALL_MORE',"További modulok telepítése");
+
+/modules/system/language/english/admin/users.php
+define('_AM_SYSTEM_USERS_ACTIVATE', 'Felhasználó aktiválása');
+
+/modules/system/language/english/blocks.php
+define('_MB_SYSTEM_BLOCK_HEIGHT',"Blokk magasság (sorok)");
+
+install/language/english/install.php
+define('CHMOD_CHGRP_REPEAT', 'Újra');
+define('CHMOD_CHGRP_IGNORE', 'Mindenképpen használd');
+define('CHMOD_CHGRP_ERROR', 'Előfordulhat, hogy a telepítő nem tudja írni a %1$s konfigurációs fájlt.<p>A PHP a %2$s felhasználó és a %3$s csoport alatt ír fájlokat.<p>A szörnyűség
+
+MÓDOSÍTOTT MEGHATÁROZÁSOK
+xoops_lib/modules/protector/language/english/modinfo.php
+define($constpref . '_HIJACK_TOPBITDSC', ...
+
+/modules/system/themes/default/language/english/admin.php
+define('_OXYGEN_CODESVN', 'Kódtár');
+
+install/language/english/install.php
+define('SAVED_MAINFILE', 'Beállítások elmentve');
+define('ERR_NEED_WRITE_ACCESS', 'A szervernek írási hozzáférést kell adni a következő fájlokhoz és mappákhoz<br />(azaz <em>chmod 775 directory_name</em> UNIX/LINUX szerveren)<br />Ha nem érhetők el, vagy nem megfelelően hozták létre, kérjük, hozza létre manuálisan a jogosultságokat, és állítsa be megfelelően.');
+define('ERR_COPY_MAINFILE', 'Nem sikerült átmásolni a terjesztési fájlt ide: %s');
+define('ERR_WRITE_MAINFILE', 'Nem sikerült írni a %s-ba. Kérjük, ellenőrizze a fájl jogosultságát, és próbálja újra.');
+define('ERR_READ_MAINFILE', 'A %s nem nyitható meg olvasásra');
+
+/modules/system/themes/zetadigme/language/english/admin.php
+define('_MD_CODESVN', 'Kódtár');
+
+ÚJ FÁJLOK:
+/language/english/stopwords.php
+/language/english/xmf.php
+
+FRISSÍTETT XoopsMailerLocal osztálypélda:
+htdocs/language/english/xoopsmailerlocal.php
+
+===============================
+2014.06.2014: 2.5.7-es verzió végleges
+===============================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+/install/language/english/install.php
+- added define('WRITTEN_LICENSE',"Written XOOPS %s Licenckulcs: <strong>%s</strong>");
+
+===============================
+2014.03.18.: 2.5.7 RC1 verzió
+===============================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+/modules/system/language/english/admin.php
+- added define('_AM_SYSTEM_USAGE',"Használat");
+- hozzáadva define('_AM_SYSTEM_ACTIVE',"Active");
+
+
+===============================
+2012.04.15.: 2.5.5-ös verzió
+===============================
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+- hozzáadva define("_AM_MODULEADMIN_HOME", "Home");
+- hozzáadva define("_AM_MODULEADMIN_DASHBOARD", "Irányítópult");
+- hozzáadva define("_AM_MODULEADMIN_ABOUT", "About");
+- hozzáadva define("_AM_MODULEADMIN_PERMISSIONS", "Engedélyek");
+- added define("_AM_MODULEADMIN_ABOUT_RELEASEDATE","Megjelent: ");
+- hozzáadva define("_AM_MODULEADMIN_ABOUT_AUTHOR","Szerző: ");
+- added define("_AM_MODULEADMIN_ABOUT_CREDITS","Kirovatok: ");
+- hozzáadva define("_AM_MODULEADMIN_ABOUT_LICENSE","Licenc: ");
+- added define("_AM_MODULEADMIN_ABOUT_AUTHOR_NAME","Szerző neve: ");
+- added define("_AM_MODULEADMIN_ABOUT_AUTHOR_INFO","Szerzői adatok");
+- added define("_AM_MODULEADMIN_ADMIN_FOOTER", "<div class='center smallsmall italic pad5'>Ezt a modult a <a class='tooltip' rel='external' href='http://xoops.org/' title='Látogassa meg a XOOPS közösséget'>XOOPS-közösséget</a");
+A
+
+/language/english/calendar.php
+- hozzáadva define("_CAL_FORMAT","Y-m-d");
+
+/xoops_lib/modules/protector/language/english/modinfo.php
+
+- hozzáadva define($constpref."_ADMINHOME","Home");
+- hozzáadva define($constpref."_ADMINABOUT","Névjegy");
+- added define($constpref.'_STOPFORUMSPAM_ACTION','Stop Forum Spam');
+- added define($constpref.'_STOPFORUMSPAM_ACTIONDSC','Ellenőrzi a POST-adatokat a www.stopforumspam.com adatbázisban regisztrált spammerek ellen. php CURL lib.');
+
+
+/install/language/english/install.php
+- added define( "SZŰRŐ_FUNKCIÓK", "Szűrő függvények");
+
+/language/english/global.php
+- hozzáadva define('_DBDATESTRING', 'Y-m-d');
+- hozzáadva define('_DBTIMESTRING', 'H:i:s');
+- added define('_DBTIMESTAMPSTRING', 'Y-m-d H:i:s');
+
+/language/english/pmsg.php
+- added define('_MD_PM_READ', 'Már olvasva');
+
+/modules/system/language/english/admin.php
+- added define("_AM_SYSTEM_UNINSTALL","Eltávolítás");
+
+LÁSD MÉG:
+/modules/profile/docs/lang_diff.txt
+
+===============================
+2011/11/17: 2.5.4-es verzió
+===============================
+
+/Frameworks/moduleclasses/moduleadmin/language/english/main.php
+_AM_MODULEADMIN_CONFIG_DB
+_AM_MODULEADMIN_CONFIG_ADMIN
+
+===============================
+2011/10/10: Verzió 2.5.4 RC
+===============================
+
+ÚJ FÁJLOK:
+modules/pm/language/english/help/help.html
+modules/profile/language/english/help/help.html
+modules/protector/language/english/help/help.html
+
+HOZZÁADOTT/TÖRÖLT MEGHATÁROZÁSOK
+
+/language/english/pmsg.php
+delete define('_MD_PM_READ', 'Már olvasta');
+
+/language/english/user.php
+- hozzáadva define('_US_SKYPE', 'Skype');
+- hozzáadva define('_US_FACEBOOK', 'Facebook');
+
+/modules/pm/language/english/main.php
+- deleted define("_MD_PM_RECEIVE","RECEIVE");
+- törölve define("_MD_PM_POST","POST");
+- deleted define("_MD_PM_READBOX","READBOX");
+- deleted define("_MD_PM_RSAVEBOX","Fogadás_SAVEBOX");
+- deleted define("_MD_PM_SENTBOX","SENTBOX");
+- deleted define("_MD_PM_PSAVEBOX","Post_SAVEBOX");
+- deleted define("_MD_PM_SAVED","Sikeresen mentve");
+- deleted define("_MD_PM_TOC","From: ");
+- deleted define("_MD_PM_UID","Feladó azonosítója");
+
+/language/english/findusers.php
+- hozzáadva define('_MA_USER_FACEBOOK', 'Facebook link'); //TEENDŐ
+- hozzáadva define('_MA_USER_SKYPE', 'Skype Link');//TEENDŐ
+
+/modules/pm/language/english/modinfo.php
+- hozzáadva define("_MI_PM_ABOUT", "About");
+
+/modules/profile/language/english/admin.php
+- hozzáadva define('_PROFILE_AM_ACTION', 'Action');
+
+/modules/profile/language/english/modinfo.php
+- hozzáadva define("_PROFILE_MI_ABOUT", "About");
+- hozzáadva define("_PROFILE_MI_HOME", "Home");
+
+
+/modules/system/language/english/admin/preferences.php
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_GENERAL","Általános beállítások");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_USERSETTINGS","Felhasználói adatok beállításai");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_METAFOOTER","Metacímkék és lábléc");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_CENSOR","Szócenzúra beállítások");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_SEARCH","Keresési beállítások");
+- ​​deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_MAILER","E-mail beállítása");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_MD_AM_AUTHENTICATION","Authentication Options");*/
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_GENERAL","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_USERSETTINGS","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_METAFOOTER","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_CENSOR","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_SEARCH","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_MAILER","A faire");
+- deleted define("_AM_SYSTEM_PREFERENCES_NAV_TIPS_MD_AM_AUTHENTICATION","A faire");
+- deleted define("_MD_AM_LOADINGIMG", "Megjelenítés betöltése... kép?");
+- deleted define("_MD_AM_CHNGUTHEME", "Minden felhasználó téma módosítása");
+
+/modules/system/language/english/admin/users.php
+- added define("_AM_SYSTEM_USERS_ACCEPT_EMAIL","E-mail elfogadása adminisztrátortól");
+
+- deleted define("_AM_SYSTEM_USERS_NAV_MANAGER","Felhasználókezelő");
+- deleted define("_AM_SYSTEM_USERS_USERPOST","Felhasználói bejegyzések");
+- deleted define("_AM_SYSTEM_USERS_STORIES","Történetek");
+- deleted define("_AM_SYSTEM_USERS_COMMENTS","Megjegyzések");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","Nyomja meg az alábbi gombot az adatok szinkronizálásához, ha úgy gondolja, hogy a fenti felhasználói bejegyzések információi nem a tényleges állapotot jelzik");
+- deleted define("_AM_SYSTEM_USERS_CNGTCOM","Nem sikerült összes megjegyzést lekérni");
+- deleted define("_AM_SYSTEM_USERS_CNGTST","Nem sikerült lekérni az összes történetet");
+- deleted define("_AM_SYSTEM_USERS_LIST","Lista");
+- deleted define("_AM_SYSTEM_USERS_USERPOST","Felhasználói bejegyzések");
+- deleted define("_AM_SYSTEM_USERS_STORIES","Történetek");
+- deleted define("_AM_SYSTEM_USERS_COMMENTS","Megjegyzések");
+- deleted define("_AM_SYSTEM_USERS_PTBBTSDIYT","Nyomja meg az alábbi gombot az adatok szinkronizálásához, ha úgy gondolja, hogy a fenti felhasználói bejegyzések információi nem jelzik a tényleges állapotot");
+- deleted define("_AM_SYSTEM_USERS_CNGTCOM","Nem sikerült lekérni az összes megjegyzést");
+- deleted define("_AM_SYSTEM_USERS_CNGTST","Nem sikerült lekérni az összes történetet");
+- deleted define("_AM_SYSTEM_USERS_LIST","Lista");
+
+xoops_lib/modules/protector/language/english/admin.php
+- added define("_AM_ADV_REGISTERGLOBALS2","és tedd bele az alábbi sort:");
+
+MÓDOSÍTOTT FÁJLOK:
+
+/modules/system/language/english/admin/users.php (Mamba)/
+/language/english/mail_template/activated.tpl
+/language/english/mail_template/adminactivate.tpl
+/language/english/mail_template/lostpass1.tpl
+/language/english/mail_template/lostpass2.tpl
+/language/english/mail_template/register.tpl
+/language/english/mail_template/welcome.tpl
+/modules/system/language/english/admin/avatars.php
+/modules/system/language/english/admin/banners.php
+/modules/system/language/english/admin/blocksadmin.php
+/modules/system/language/english/admin/comments.php
+/modules/system/language/english/admin/preferences.php
+/modules/system/language/english/admin/userrank.php
+/modules/system/language/english/admin/users.php
+/modules/system/language/english/help/mailusers.html
+/modules/system/language/english/help/preferences.html
+/modules/system/language/english/admin.php
+/modules/system/language/english/blocks.php
+/modules/system/language/english/modinfo.php
+/modules/system/themes/default/language/english/admin.php
+/modules/system/themes/zetadigme/language/english/admin.php
+/themes/suico/language/english/main.php
+/themes/zetagenesis/language/english/main.php
+
+
+===============================
+2011/10/05: Verzió 2.5.4 Béta
+===============================
+- frissített több angol fordítást (DCrussader/Mamba)
+- törölve language/english/calendar.php _CAL_DEF_DATE_FORMAT
+- törölve language/english/calendar.php _CAL_TT_DATE_FORMAT
+- törölt modulok/system/language/english/admin/users.php _AM_SYSTEM_USERS_NAV_MANAGER
+- törölt modulok/system/language/english/admin/preferences.php _MD_AM_LOADINGIMG
+- törölt modulok/system/language/english/admin/preferences.php _MD_AM_CHNGUTHEME
+- törölt modulok/pm/language/english/admin/main.php _MD_PM_RECEIVE, _MD_PM_POST, _MD_PM_READBOX, _MD_PM_RSAVEBOX, _MD_PM_SENTBOX, _MD_PM_PSAVEBOX, _MD_PM_SAVED, _MD_PM_TOC
+- hozzáadva /modules/profile/language/english/admin.php _PROFILE_AM_ACTION
+- hozzáadva /modules/profile/language/english/main.php _PROFILE_MI_ABOUT
+- hozzáadva /modules/profile/language/english/main.php _PROFILE_MI_HOME
+- hozzáadva /modules/pm/language/english/modinfo.php _MI_PM_ABOUT
+- hozzáadott modulok/system/language/english/admin/users.php _AM_SYSTEM_USERS_FACEBOOK, _AM_SYSTEM_USERS_SKYPE
+- hozzáadott nyelv/angol/user.php _US_SKYPE, _US_FACEBOOK
+
+xoops_lib/modules/protector/language/english/modinfo.php
+- added define($constpref.'_STOPFORUMSPAM_ACTION','Stop Forum Spam');
+- added define($constpref.'_STOPFORUMSPAM_ACTIONDSC','Ellenőrzi a POST-adatokat a www.stopforumspam.com adatbázisban regisztrált spammerek ellen. php CURL lib.');
+
+
+
+===============================
+2011/09/06: Verzió 2.5.2 RC
+===============================
+ - hozzáadott nyelv/english/misc.php _MSC_CLICK_TO_OPEN_IMAGE, _MSC_RESIZED_IMAGE, _MSC_ORIGINAL_IMAGE
+ - hozzáadott nyelv/english/pmsg.php _MD_PM_SURE_TO_DELETE, _MD_PM_READ
+ - modulok hozzáadva/pm/language/english/admin/main.php _MD_PM_READ, _MD_PM_SUBJECT_ICONS
+ - modules\system/language/english/admin/tplsets.php _AM_SYSTEM_TEMPLATES_SET
+ - eltávolított modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+ - eltávolított modules/system/language/english/admin/blocksadmin.php _AM_SYSTEM_BLOCKS_SAVE
+ - hozzáadott nyelv/english/calendar.php _CAL_DEF_DATE_FORMAT
+ - hozzáadott nyelv/english/calendar.php _CAL_TT_DATE_FORMAT
+
+===============================
+2011.03.15.: RC 2.5.1-es verzió
+===============================
+
+Hozzáadott nyelvi állandók:
+  modules/system/language/english/admin/images.php _AM_SYSTEM_IMAGES_URL
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XOOPSENGINE
+
+Módosított nyelvi állandók:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_ABOUT_TEXT, _OXYGEN_WEBSITE
+  modules/system/language/english/helper/help_center.html, modulesadmin.html
+
+Eltávolított nyelvi állandók:
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _FORCEGEN_TEXT _OXYGEN_POWERED_BY
+  modules/system/themes/default/language/english/admin/admin.php _OXYGEN_XGIFTSHOP, _OXYGEN_XDONATIONS, _OXYGEN_XDONATIONS_TEXT, _OXYGEN_KEY, _OXYGEN_LICENSE, _FORCEGEN_TEXT _OXYGEN_POWERED_BY
