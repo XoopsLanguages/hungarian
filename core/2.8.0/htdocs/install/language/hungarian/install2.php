@@ -11,7 +11,7 @@ define('_INSTALL_WEBMASTERD', 'Az oldal webmesterei');
 define('_INSTALL_REGUSERS', 'Regisztrált felhasználók');
 define('_INSTALL_REGUSERSD', 'Regisztrált felhasználók csoportja');
 define('_INSTALL_ANONUSERS', 'Névtelen felhasználók');
-define('_INSTALL_ANONUSERSD', 'Anonymous Users Group');
+define('_INSTALL_ANONUSERSD', 'Névtelen felhasználói csoport');
 /**
  * New Group types
  */
