@@ -276,3 +276,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [hungarian] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Jelszó megjelenítése');
+define('_HIDE_PASSWORD', 'Jelszó elrejtése');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'A fiók nem lett elmentve: a jelenlegi szintjét nem sikerült beolvasni. Kérjük, próbálja újra.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'A fiók nem lett aktiválva: a megjegyzett eszközeit nem sikerült elfelejteni. Kérjük, próbálja újra.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'A fiók nem lett elmentve: a szintjét közben valaki más megváltoztatta. Töltse újra a fiókot, és próbálja újra.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'A fiókot nem sikerült elmenteni.');

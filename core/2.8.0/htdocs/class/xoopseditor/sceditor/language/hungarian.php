@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Szélesség:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Magasság:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Wiki-hivatkozás');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Wiki-oldal:');
+
+// ---- scaffolded for [hungarian] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'MP3 hang');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'MP3 URL (https://.../fajl.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'A képet nem sikerült feltölteni:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'A kép nagyobb, mint amennyit ez a képkategória megenged.');

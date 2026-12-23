@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Hivatkozások');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elemek');
+
+// ---- scaffolded for [hungarian] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Nincs közzétett biztonsági figyelmeztetés, amely a telepített verziót érintené (a Packagist alapján ellenőrizve).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'A biztonsági figyelmeztetések ellenőrzése nem érhető el.');

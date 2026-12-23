@@ -48,3 +48,13 @@ define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "A \"Várakozó tartalom\" blokk
 
 //2.7.1 backfilled translations
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Blokk magassága (sorok)');
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Nyelv');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Nyelv megjelenítése');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Zászlórács');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Zászlók és eredeti nevek');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Csak eredeti nevek');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Legördülő lista');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Oszlopok (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Zászló szélessége képpontban (16–48)');

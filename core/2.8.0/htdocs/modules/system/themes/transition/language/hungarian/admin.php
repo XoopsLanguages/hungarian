@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Ha további segítségre és információra van s
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Composer csomagok');
+
+// ---- scaffolded for [hungarian] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Szerkesztők');
+define('_OXYGEN_DARK_MODE', 'Sötét mód');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Nincs közzétett biztonsági figyelmeztetés, amely a telepített verziót érintené (a Packagist alapján ellenőrizve).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'A biztonsági figyelmeztetések ellenőrzése nem érhető el.');

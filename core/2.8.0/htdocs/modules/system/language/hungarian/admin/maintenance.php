@@ -63,3 +63,7 @@ define('_AM_SYSTEM_MAINTENANCE_CHOICE2', 'Tábla(k) ellenőrzése');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE4', 'Tábla(k) elemzése');
 define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'rekord(ok)');
 define('_AM_SYSTEM_MAINTENANCE_CHOICE1', 'Tábla(k) optimalizálása');
+
+// ---- scaffolded for [hungarian] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'A kimentési könyvtárat nem sikerült létrehozni vagy védetté tenni, ezért nem készült kimentés.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'A kimentés elkészült, de a jogosultságait nem sikerült a tulajdonosra korlátozni (0600). Ellenőrizze a fájlt, mielőtt a kiszolgálón hagyja.');

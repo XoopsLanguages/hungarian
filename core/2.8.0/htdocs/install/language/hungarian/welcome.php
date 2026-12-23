@@ -19,7 +19,7 @@ $content = '
 <h3>Követelmények</h3>
 <ul>
     <li>WWW szerver (<a href="https://www.apache.org/" rel="external">Apache</a>, <a href="https://www.nginx.com/" rel="external">NGINX</a>, IIS stb)</li>
-    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.2 vagy magasabb, 8.4+ ajánlott</li>
+    <li><a href="https://www.php.net/" rel="external">PHP</a> 8.4 vagy magasabb, 8.5+ ajánlott</li>
     <li><a href="https://www.mysql.com/" rel="external">MySQL</a> 5.7.8 vagy magasabb, 8.4.5+ ajánlott </li>
 </ul>
 <h3>Ön előtt install</h3>

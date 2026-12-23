@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Eszköztár');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Hozzászólás megjelenítési beállításai');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Blokkok szerkesztése');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Blokk szerkesztése');
+define('THEME_TOOLBAR_SETTINGS', 'Beállítások');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Vezérlőpult');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Rendszerkonfiguráció');
+define('THEME_TOOLBAR_PREFERENCES', 'Tulajdonságok');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Rendszermodul');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Általános beállítások');
+define('THEME_TOOLBAR_MENUS', 'Menük');
+define('THEME_TOOLBAR_LANGUAGES', 'Nyelvek');
+define('THEME_TOOLBAR_TOOLS', 'Eszközök');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Rendszerbeállítások');
+define('THEME_TOOLBAR_MODULES', 'Modulok');
+define('THEME_TOOLBAR_BLOCKS', 'Blokkok');
+define('THEME_TOOLBAR_TEMPLATES', 'Sablonok');
+define('THEME_TOOLBAR_MAINTENANCE', 'Karbantartás');
+define('THEME_TOOLBAR_DEBUGMODE', 'Hibakereső mód');
+define('THEME_TOOLBAR_THIS_MODULE', 'Ez a modul');
+define('THEME_TOOLBAR_USER_TOOLS', 'Felhasználó');
+define('THEME_TOOLBAR_USERS', 'Felhasználók');
+define('THEME_TOOLBAR_GROUPS', 'Csoportok');
+define('THEME_TOOLBAR_RANKS', 'Rangok');
+define('THEME_TOOLBAR_FIND', 'Keresés');
+define('THEME_TOOLBAR_MAIL', 'Levelezés');
+define('THEME_TOOLBAR_COMMENTS', 'Hozzászólások');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Kép');
+define('THEME_TOOLBAR_IMAGES', 'Képek');
+define('THEME_TOOLBAR_AVATARS', 'Avatarok');
+define('THEME_TOOLBAR_SMILIES', 'Hangulatjelek');
+define('THEME_TOOLBAR_BANNERS', 'Bannerek');

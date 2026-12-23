@@ -37,3 +37,6 @@ define('_CONTINUE', 'Folytatás');
 define('XOOPS_ERROR_ENCOUNTERED', 'Hiba');
 define('XOOPS_ERROR_SEE_BELOW', 'Az üzenetekhez lásd alább.');
 define('_FILE_ACCESS_ERROR', 'Nem sikerült elérni a fájlt %s');
+
+// ---- scaffolded for [hungarian] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Navigáció átváltása');

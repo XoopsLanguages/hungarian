@@ -116,3 +116,7 @@ define('THEME_OL_MEMBERS', 'Tagok');
 define('THEME_OL_MEMBER', 'Tag');
 define('THEME_OL_GUESTS', 'Vendégek');
 define('THEME_OL_GUEST', 'Vendég');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_MENUS', 'Menük');
+define('THEME_TOOLBAR_LANGUAGES', 'Nyelvek');

@@ -124,3 +124,21 @@ define('_US_DESCRIPTIONMAX', 'Maximális hossz: %s');
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', 'Biztosan ki szeretne jelentkezni?');
 
+
+// ---- scaffolded for [hungarian] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'A jelszó olyan karaktert tartalmaz, amely nem használható.');
+define('_US_PWDTOOLONG', 'A jelszó meghaladja a megengedett maximális hosszt.');
+define('_US_FORGETDEVICES', 'Megjegyzett eszközök elfelejtése');
+define('_US_FORGETDEVICES_CONFIRM', 'Megakadályozza, hogy a fiókot megjegyző eszközök automatikusan bejelentkezzenek? Mindegyik eszköz legközelebb a jelszavát fogja kérni. A más eszközökön már megnyitott munkamenetek a lejáratukig nyitva maradnak; a jelszó megváltoztatásával azokat is megszüntetheti.');
+define('_US_FORGETDEVICES_DONE', 'A megjegyzett eszközei el lettek felejtve. Mindegyik eszköz legközelebb a jelszavát fogja kérni.');
+define('_US_FORGETDEVICES_FAILED', 'A megjegyzett eszközöket nem sikerült elfelejteni. Kérjük, próbálja újra később.');
+define('_US_REMEMBER_NOT_CLEARED', 'Az ezen az eszközön megjegyzett bejelentkezést nem sikerült törölni a kiszolgálón. A tulajdonosa megállíthatja a fiókbeállításokban a „Megjegyzett eszközök elfelejtése” művelettel.');
+define('_US_LOGOUT_UNCONFIRMED', 'Ez az eszköz kijelentkezett, de az oldal nem tudta megerősíteni, hogy a megjegyzett bejelentkezés vissza lett vonva. Ha úgy gondolja, hogy a sütit lemásolták, használja a „Megjegyzett eszközök elfelejtése” lehetőséget, vagy változtassa meg a jelszavát.');
+define('_US_REMEMBER_NOT_SAVED', 'Bejelentkezett, de ezt az eszközt nem sikerült megjegyezni. Legközelebb jelszót fog kérni tőle a rendszer.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Webmesterek');
+define('_US_GROUP_USERS', 'Regisztrált felhasználók');
+define('_US_GROUP_ANONYMOUS', 'Névtelen felhasználók');
+define('_US_LANGUAGE', 'Nyelv');
+define('_US_LANGUAGE_DESC', 'Válassza ki a fiókjához használt nyelvet.');

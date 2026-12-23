@@ -311,3 +311,33 @@ define('_MD_AM_TWOFACTORMODE', 'Kétlépcsős hitelesítés');
 define('_MD_AM_TWOFACTORMODEDSC', 'A Ki minden második lépéses ellenőrzést szüneteltet, miközben megtartja minden tag regisztrációját. A Választható lehetővé teszi a tagoknak, hogy hitelesítő alkalmazást vagy e-mail kódokat regisztráljanak, és ellenőrzi a már regisztrált tagokat.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Ki (szüneteltetve)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Választható');
+
+// ---- scaffolded for [hungarian] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Szerkesztők');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'SCEditor eszköztárgombjai');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Az SCEditor eszköztárában megjelenő gombok. Megtartják a szokásos sorrendjüket és csoportosításukat; egy gomb elrejtéséhez törölje a kijelölését. Az mp3 gomb csak akkor jelenik meg, ha az mp3 bővítmény be van kapcsolva a textsanitizer config.php fájljában (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'SCEditor bővítmények');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Betöltendő opcionális SCEditor bővítmények: autosave (visszaállítja az el nem küldött szöveget), autoyoutube (a beillesztett YouTube-hivatkozásokat videóvá alakítja), plaintext (beillesztés egyszerű szövegként), undo (visszavonás/újra előzmények).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Engedélyezi a hangulatjeleket az SCEditorban?');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Megjeleníti a hangulatjel-gombot, és gépelés közben képekké alakítja a smiley-kódokat. A smiley-k a Rendszer > Smilies menüből származnak.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Engedélyezi az SCEditor átméretezését?');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Lehetővé teszi, hogy a felhasználók az alsó szél húzásával átméretezzék a szerkesztőt.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Nőjön az SCEditor a tartalmával?');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'A szöveg növekedésével automatikusan magasabbá teszi a szerkesztőt.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Engedélyezi a helyesírás-ellenőrzést az SCEditorban?');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Gépelés közben a böngésző helyesírás-ellenőrzőjét használja.');
+define('_MD_AM_SCEDITOR_WIDTH', 'SCEditor szélessége');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Alapértelmezett szélesség, például 100% vagy 600px. A saját szélességet megadó modul megtartja azt.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'SCEditor magassága');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Alapértelmezett magasság, például 400px. A saját magasságot megadó modul megtartja azt.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'SCEditor képejtési kategóriája');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'Annak a képkategóriának az azonosítója, amely a szerkesztőbe ejtett vagy beillesztett képeket fogadja (lásd Rendszer > Képek). A 0 kikapcsolja ezt. Csak azok a bejelentkezett felhasználók ejthetnek képeket, akik tölthetnek fel az adott kategóriába.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Az oldal alapértelmezése —');

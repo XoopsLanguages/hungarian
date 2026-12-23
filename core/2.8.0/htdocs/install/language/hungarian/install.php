@@ -208,3 +208,12 @@ define('_WEBSITE_CENSOR_REPLACE', 'HOpp');
 // 2.7.1
 define('MISSING_REQUIRED_EXTENSIONS', 'Required PHP extensions are missing');
 define('MISSING_REQUIRED_EXTENSIONS_MSG', 'XOOPS cannot be installed because the following mandatory PHP extension(s) are not available: %s. Enable them in your PHP configuration (php.ini) and restart your web server, then reload this page.');
+
+// ---- scaffolded for [hungarian] from english/htdocs/install/language/english/install.php ----
+define('ADMIN_SHOW_PASSWORDS', 'Jelszavak megjelenítése');
+define('ADMIN_HIDE_PASSWORDS', 'Jelszavak elrejtése');
+define('ERR_PASSWORD_CHARACTER', 'A jelszó olyan karaktert tartalmaz, amely nem használható.');
+define('TOGGLE_NAVIGATION', 'Navigáció átváltása');
+
+// XOOPS 2.8.0
+define('ERR_LIBRARIES_NOT_INSTALLED', 'A XOOPS könyvtárai nincsenek telepítve ebben a mappában: hiányzik a vendor/autoload.php vagy az XMF könyvtár. Használja a kiadási csomagot, amely tartalmazza őket, vagy futtassa a "composer install" parancsot a forráskód gyökérmappájában.');

@@ -79,7 +79,7 @@ define('_MI_DEFAULT_NOTIFICATION_METHOD_PM', 'Privát üzenet');
 define('_MI_SYSTEM_MENUS_ACTIVE', 'Menürendszer engedélyezése');
 define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Engedélyezze a beépített menükezelő rendszert a webhelyen való navigációhoz');
 
-//2.8.0
+// XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Nyelvi adminisztráció engedélyezése');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Kezelje a területi beállítások nyilvántartását, a nyelvi csomagokat, az állapotellenőrzéseket és az oldal fordítási felülbírálásait.');
 define('_MI_SYSTEM_BNAME14', 'Nyelvváltó');

@@ -50,3 +50,8 @@ define('_BANNERS_LOGIN_OK', 'OK');
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Kijelentkezett a hirdetési panelről');
+
+// ---- scaffolded for [hungarian] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Kijelentkezik a bannerügyfél-felületről?');
+define('_BANNERS_LOGGED_OUT', 'Kijelentkezett a bannerügyfél-felületről.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Elküldi a(z) %d. banner statisztikáját a fiókjához tartozó e-mail-címre?');

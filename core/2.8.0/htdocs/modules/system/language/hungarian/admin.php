@@ -70,3 +70,7 @@ define('_AM_SYSTEM_USAGE', 'Felhasználás');
 define('_AM_SYSTEM_ACTIVE', 'Aktív');
 define('_AM_SYSTEM_MENUS', 'Menük');
 define('_AM_SYSTEM_MENUS_DESC', 'Webhely-navigációs menük kezelése');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Nyelvek');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'A telepített felületi nyelvek, a nyelvi csomagok állapota és az oldal saját fordításainak kezelése.');

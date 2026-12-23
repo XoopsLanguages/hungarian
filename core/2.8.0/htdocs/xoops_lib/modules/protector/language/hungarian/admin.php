@@ -11,8 +11,7 @@ define('_AM_TH_ÜGYNÖK', 'AGENT');
 define('_AM_TH_TYPE', 'Típus');
 define('_AM_TH_DESCRIPTION', 'Leírás');
 define('_AM_TH_BADIPS','Rossz IP-k<br><br><span style="font-weight:normal;">Írjon mindegyik IP egy sort<br>üres azt jelenti, hogy minden IP engedélyezett</span>');
-define('_AM_TH_GROUP1IPS','Engedélyezett IP-címek csoporthoz=1<br><br><span style="font-weight:normal;">Írjon mindegyik IP egy sort.<br>192.168. jelentése 192.168.*<br>üres azt jelenti, hogy minden IP engedélyezett</span>
-A');
+define('_AM_TH_GROUP1IPS','Engedélyezett IP-címek az 1. csoport számára<br><br><span style="font-weight:normal;">Soronként egy címet vagy előtagot adjon meg. Az előtagok ponttal vagy kettősponttal végződnek (192.168. vagy 2001:db8:).<br>Adja meg a saját jelenlegi IP-címét is, vagy hagyja üresen, ha minden IP-cím engedélyezett.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Tömör napló');
 define('_AM_BUTTON_COMPACTLOG', 'Tömörítés!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'A megkettőzött (IP,Típus) rekordok eltávolításra kerülnek');
@@ -71,3 +70,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Utolsó óra');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [hungarian] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Egyik lista sem lett elmentve. Adjon meg érvényes, 1. csoportba tartozó címeket vagy előtagokat, amelyek tartalmazzák az Ön jelenlegi IP-címét, vagy hagyja üresen a mezőt, ha minden IP-cím engedélyezett.');

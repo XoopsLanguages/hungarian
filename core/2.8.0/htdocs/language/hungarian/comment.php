@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Hozzászólások letiltása');
 define('_CM_USER', 'Név');
 define('_CM_EMAIL', 'E-mail');
 define('_CM_URL', 'Weboldal');
+
+// ---- scaffolded for [hungarian] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'A hozzászólást nem sikerült elmenteni.');
