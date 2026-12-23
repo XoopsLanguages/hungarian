@@ -1,8 +1,8 @@
 <?php
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Zászló (nem kötelező)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatikus megjelölés (nyelvtől függően)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'A zászló automatikusan hozzárendelődik. Válasszon egy helyi PNG-t a képek/jelzők közül a felülbíráláshoz, vagy törölje a fájlnevet az automatikus választás visszaállításához.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Automatikus zászló (nyelvtől függően)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'A zászló automatikusan hozzárendelődik. Válasszon másikat az images/flags mappából, vagy az automatikus zászlót a visszaálláshoz.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Eredmények letöltése');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Letöltve és telepítve');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP elküldve a böngészőbe (nincs telepítve)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', '%d forrásfájlok frissítve. Bizto
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Kód előnézete');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Szűrés nyelvnév vagy kód alapján');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Kijelölve (beleértve a rejtett sorokat):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Az új látogatók a böngészőjük nyelvén lássák az oldalt, ha az itt engedélyezve van');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Egyébként az új látogatók az alapértelmezett nyelvet látják. A nyelvi blokk és a felhasználói profilban megadott nyelv mindig elsőbbséget élvez.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'A fordítási gyorsítótár ürítése');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Kézi szerkesztések után frissítse a fordításokat. Ezenkívül törli az összes megjelenített Smarty kimeneti gyorsítótárat.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'A fordítás és a renderelt Smarty kimeneti gyorsítótárak törlődnek.');
